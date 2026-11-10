@@ -152,7 +152,7 @@ React.js, Tailwind CSS, Firebase
 
 ## 📫 Let's Connect
 
-- Portfolio: https://safayet-nur-portfolio.vercel.app
+- Portfolio: [https://safayet-nur-portfolio.vercel.app](https://safayetnur-portfolio.vercel.app/)
 - Email: safayetnurelectra@gmail.com
 - LinkedIn: [https://linkedin.com/in/safayet-nur/](https://www.linkedin.com/in/safayet-nur/)
 
