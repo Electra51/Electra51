@@ -151,20 +151,6 @@ React.js, Tailwind CSS, Firebase
 ---
 
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Electra51&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Electra51&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Electra51&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
 - Portfolio: [https://safayet-nur-portfolio.vercel.app](https://safayetnur-portfolio.vercel.app/)
